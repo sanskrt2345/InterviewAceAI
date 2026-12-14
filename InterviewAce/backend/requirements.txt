@@ -1,0 +1,12 @@
+fastapi>=0.110,<1.0
+uvicorn[standard]>=0.29
+pydantic[email]>=2.6,<3.0
+SQLAlchemy>=2.0,<3.0
+scikit-learn>=1.4
+python-multipart>=0.0.9
+mediapipe==0.10.33
+opencv-contrib-python>=4.10,<5
+numpy>=1.26
+shap>=0.46
+pypdf>=4.0
+python-docx>=1.1

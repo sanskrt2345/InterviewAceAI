@@ -1,0 +1,6 @@
+venv/
+.env
+*.db
+node_modules/
+backend/ai/models/
+__pycache__/
